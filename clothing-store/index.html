@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Магазин одежды | Одежда для всей семьи</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-tshirt"></i>
+                    <h1>FashionStore</h1>
+                </div>
+                
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#women">Женское</a></li>
+                        <li><a href="#men">Мужское</a></li>
+                        <li><a href="#kids">Детское</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-icons">
+                    <button class="icon-btn" id="cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                    <button class="icon-btn" id="theme-toggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Герой-секция -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Стильная одежда для всей семьи</h2>
+                    <p>Качественные материалы, современный дизайн и лучшие цены</p>
+                    <a href="#women" class="btn">Начать покупки</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Категории товаров -->
+        <div class="container">
+            <!-- Раздел Женское -->
+            <section class="category-section" id="women">
+                <div class="section-header">
+                    <h2 class="section-title">Женское</h2>
+                    <p class="section-subtitle">Современная женская одежда для любого случая</p>
+                </div>
+                
+                <div class="products-grid">
+                    <!-- Карточки товаров будут добавлены через JavaScript -->
+                </div>
+            </section>
+            
+            <!-- Раздел Мужское -->
+            <section class="category-section" id="men">
+                <div class="section-header">
+                    <h2 class="section-title">Мужское</h2>
+                    <p class="section-subtitle">Стильная и практичная мужская одежда</p>
+                </div>
+                
+                <div class="products-grid">
+                    <!-- Карточки товаров будут добавлены через JavaScript -->
+                </div>
+            </section>
+            
+            <!-- Раздел Детское -->
+            <section class="category-section" id="kids">
+                <div class="section-header">
+                    <h2 class="section-title">Детское</h2>
+                    <p class="section-subtitle">Комфортная и яркая одежда для детей</p>
+                </div>
+                
+                <div class="products-grid">
+                    <!-- Карточки товаров будут добавлены через JavaScript -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Корзина покупок (модальное окно) -->
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>Ваша корзина</h3>
+                <button class="close-btn" id="close-cart">&times;</button>
+            </div>
+            <div class="cart-body">
+                <p class="empty-cart-msg">Ваша корзина пуста</p>
+                <div class="cart-items">
+                    <!-- Элементы корзины будут добавлены через JavaScript -->
+                </div>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Итого:</span>
+                    <span class="total-price">0 ₽</span>
+                </div>
+                <button class="btn checkout-btn">Оформить заказ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-tshirt"></i>
+                    <h3>FashionStore</h3>
+                    <p>Одежда для всей семьи с 2023 года</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Категории</h4>
+                    <ul>
+                        <li><a href="#women">Женское</a></li>
+                        <li><a href="#men">Мужское</a></li>
+                        <li><a href="#kids">Детское</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Контакты</h4>
+                    <p><i class="fas fa-phone"></i> +7 (999) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> info@fashionstore.ru</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 FashionStore. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
